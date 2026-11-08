@@ -10,7 +10,8 @@ import { MagiWalletAioha } from './wallets/hive.js'
 import { MagiWalletViem } from './wallets/viem.js'
 import { MagiWalletBitcoin } from './wallets/bitcoin.js'
 import { MagiWalletViewOnly } from './wallets/view-only.js'
-export { Wallet, Asset, KeyTypes, MagiOperation, BtcClient } from './types.js'
+export { Wallet, Asset, KeyTypes } from './types.js'
+export type { MagiOperation, BtcClient } from './types.js'
 
 const notLoggedInResult = error(4900, 'Wallet not connected')
 const invalidAmtErr = error(5006, 'amount must be greater than 0')
