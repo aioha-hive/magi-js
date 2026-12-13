@@ -9,7 +9,7 @@ export interface GqlResponse<
 }
 
 const DEFAULT_GQL_API = 'https://vsc.techcoderx.com/api/v1/graphql'
-const DEFAULT_FALLBACKS = ['https://api.vsc.eco/api/v1/graphql', 'https://vsc.atexoras.com:2087/api/v1/graphql']
+const DEFAULT_FALLBACKS = ['https://api.okinoko.io/api/v1/graphql', 'https://vsc.atexoras.com:2087/api/v1/graphql']
 const DEFAULT_NET_ID = 'vsc-mainnet'
 
 export class MagiClient {
